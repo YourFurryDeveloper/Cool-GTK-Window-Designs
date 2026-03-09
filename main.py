@@ -20,6 +20,7 @@ class MyApp(Gtk.Application):
         handleBox.set_name("handle")
         handleBox.set_hexpand(True)
         handleBox.set_halign(Gtk.Align.END)
+        header.set_child(handleBox)
         header.set_size_request(-1, 23)
         
         handle = Gtk.WindowHandle()
